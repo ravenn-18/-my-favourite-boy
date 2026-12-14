@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Favourite Boy ♡</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Georgia,serif;
+ background:linear-gradient(135deg,#fff0f6,#ffe0ec,#fff7fa);
+ color:#92516d;text-align:center;
+}
+header{padding:65px 18px 35px}
+h1{font-size:36px;color:#c45e8c}
+h2{color:#c45e8c}
+p{line-height:1.8}
+.heart{font-size:40px;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.2)}}
+section{padding:25px 18px;max-width:650px;margin:auto}
+.card{
+ background:#ffffffc9;border:1px solid #f5c6d8;
+ border-radius:22px;padding:22px;margin:15px 0;
+ box-shadow:0 5px 18px #d98baa22;
+}
+button{
+ background:#e89ab9;color:white;border:0;
+ border-radius:30px;padding:13px 20px;
+ font-size:15px;margin:7px;cursor:pointer;
+}
+button:active{transform:scale(.97)}
+#message{
+ display:none;background:white;padding:22px;
+ border-radius:20px;margin-top:18px;
+ line-height:1.9;
+}
+.small{font-size:13px;color:#bd7895}
+footer{padding:35px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="heart">♡</div>
+<p>HEY, MY FAVOURITE BOY</p>
+<h1>A Little World<br>Made Just For You</h1>
+<p>Because you deserve something as special as you are. 🎀</p>
+<button onclick="document.getElementById('letters').scrollIntoView({behavior:'smooth'})">
+Open your surprise 💌
+</button>
+</header>
+
+<section>
+<div class="card">
+<h2>Dear Favourite Boy ♡</h2>
+<p>
+If I could gift you one thing, it would be the ability
+to see yourself through my eyes. You would finally
+understand how special you are to me.
+</p>
+<p>Distance can't change how much you mean to me. 🥺</p>
+</div>
+</section>
+
+<section id="letters">
+<h2>Open When... 💌</h2>
+<p class="small">Choose an envelope, my love.</p>
+
+<div class="card">
+<button onclick="show(0)">When you miss me 🥺</button>
+<button onclick="show(1)">When you overthink 🤍</button>
+<button onclick="show(2)">When you feel low 🫂</button>
+<button onclick="show(3)">When you need a smile 🤭</button>
+<button onclick="show(4)">When you can't sleep 🌙</button>
+<button onclick="show(5)">When you need love 💗</button>
+<div id="message"></div>
+</div>
+</section>
+
+<section>
+<h2>Reasons I Adore You 🌷</h2>
+<div class="card">
+<p>♡ Your beautiful smile.</p>
+<p>♡ The way you make me laugh.</p>
+<p>♡ Your cute little habits.</p>
+<p>♡ The way you care.</p>
+<p>♡ Simply because you're YOU.</p>
+</div>
+</section>
+
+<section>
+<h2>Our Little Future 🦋</h2>
+<div class="card">
+<p>♡ Long walks together.</p>
+<p>♡ Sharing our favourite food.</p>
+<p>♡ Taking silly pictures.</p>
+<p>♡ Watching sunsets.</p>
+<p>♡ Making memories without a screen between us.</p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h2>A Little Thank You 💗</h2>
+<p>
+Thank you for being you. Thank you for all the
+little moments, the laughter and the love.
+I hope I make you feel as special as you make me feel.
+</p>
+</div>
+</section>
+
+<section>
+<h2>One Last Surprise 🎁</h2>
+<div class="card">
+<p>There's one thing I want you to remember...</p>
+<button onclick="show(6)">Tap for your final letter 💌</button>
+</div>
+</section>
+
+<footer>
+<div class="heart">♡</div>
+<h2> I LOVE YOUUU </h2>
+<p>Forever your girl, with all my love.</p>
+<p class="small">Made specially for My Favourite Boy 🎀</p>
+</footer>
+
+<script>
+const notes=[
+"Kaash abhi tum mere paas hote. I would give you the biggest hug and remind you how much I love you. I miss you, my favourite boy. 💗",
+"Please don't let your thoughts make you doubt yourself. You are worthy of love, patience and happiness. You don't have to be perfect. I'm always cheering for you. 🤍",
+"Bad days don't make you any less amazing. Take things slowly, breathe and be kind to yourself. Sending you a thousand virtual hugs. 🫂",
+"HELLOOO HANDSOME! Just a reminder that your girlfriend thinks you're ridiculously cute. Now smile, that's an order! 😭💕",
+"I hope you sleep peacefully tonight. Imagine a little goodnight kiss and the warmest hug from me. Sweet dreams, my boy. 🌙",
+"You are loved more than these little words can ever explain. Never forget how precious you are to me. I'm so happy you're in my life. 💗",
+"My favourite boy, if I could choose again, I'd still choose you. Thank you for being part of my world. I love you, today and all the ordinary days ahead. Always remember that you matter so much to me. ♡"
+];
+function show(n){
+ const box=document.getElementById("message");
+ box.style.display="block";
+ box.innerText=notes[n];
+ box.scrollIntoView({behavior:"smooth",block:"center"});
+}
+</script>
+</body>
+</html>
